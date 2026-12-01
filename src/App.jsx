@@ -122,7 +122,7 @@ function Hero() {
       </div>
       <motion.div className="hero-art" initial={{ opacity: 0, scale: 0.82, rotate: -8 }} animate={{ opacity: 1, scale: 1, rotate: 0 }} transition={{ duration: 1, delay: 0.15, ease: "easeOut" }}>
         <div className="core-card">
-          <img className="profile-photo" src="/photo.jpg.jpeg" alt="Adarsh Mishra" />
+          <img className="profile-photo" src="/photo.jpeg" alt="Adarsh Mishra" />
           <div className="profile-photo-overlay">
             <span>Adarsh Mishra</span>
             <small>Full-stack developer</small>
