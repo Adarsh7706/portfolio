@@ -12,7 +12,7 @@ const profile = {
   tagline: "I’m a full-stack developer focused on building practical web applications.",
   email: "1adarshom@gmail.com",
   github: "https://github.com/Adarsh7706", // TODO: add your GitHub profile
-  linkedin: "https://www.linkedin.com/in/adarsh-mishra", // TODO: add your LinkedIn profile
+  linkedin: "https://www.linkedin.com/in/adarsh-mishra-71b77b362/", // TODO: add your LinkedIn profile
   resume: "/resume.pdf" // Add your resume as public/resume.pdf
 };
 
